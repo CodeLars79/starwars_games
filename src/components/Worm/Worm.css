@@ -1,0 +1,174 @@
+.worm-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.worm-scoreboard {
+  display: flex;
+  gap: 40px;
+  margin-bottom: 18px;
+  color: var(--text2);
+  font-size: 18px;
+  letter-spacing: 2px;
+}
+
+.worm-panel {
+  padding: 14px;
+  width: 420px;
+  max-width: 100%;
+  background: var(--text2);
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.worm-board {
+  position: relative;
+  display: grid;
+  gap: 2px;
+  aspect-ratio: 1 / 1;
+  width: 100%;
+  padding: 6px;
+  background: #202533;
+  border-radius: 12px;
+}
+
+.worm-cell {
+  border-radius: 3px;
+}
+
+.worm-cell--body {
+  background: #37d67a;
+  border-radius: 4px;
+}
+
+.worm-cell--head {
+  background: #7dffb0;
+  border-radius: 4px;
+  box-shadow: 0 0 8px rgba(125, 255, 176, 0.9);
+}
+
+.worm-cell--food {
+  background: #ffd23f;
+  border-radius: 50%;
+  box-shadow: 0 0 10px rgba(255, 210, 63, 0.95);
+  animation: worm-pulse 1s ease-in-out infinite;
+}
+
+@keyframes worm-pulse {
+  0%,
+  100% {
+    transform: scale(0.8);
+    opacity: 0.85;
+  }
+  50% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.worm-overlay {
+  position: absolute;
+  inset: 6px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-radius: 12px;
+  background: rgba(23, 27, 38, 0.82);
+  text-align: center;
+  padding: 12px;
+}
+
+.worm-overlay__title {
+  color: var(--text2);
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.worm-overlay__sub {
+  color: var(--text2);
+  opacity: 0.85;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.worm-dpad {
+  display: grid;
+  grid-template-columns: repeat(3, 48px);
+  grid-template-rows: repeat(2, 48px);
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.worm-dbtn {
+  border: none;
+  border-radius: 10px;
+  background: var(--text2);
+  color: var(--text);
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.worm-dbtn:hover {
+  background: var(--text);
+  color: var(--text2);
+}
+
+.worm-dbtn--up {
+  grid-column: 2;
+  grid-row: 1;
+}
+.worm-dbtn--left {
+  grid-column: 1;
+  grid-row: 2;
+}
+.worm-dbtn--down {
+  grid-column: 2;
+  grid-row: 2;
+}
+.worm-dbtn--right {
+  grid-column: 3;
+  grid-row: 2;
+}
+
+.worm-btn {
+  margin-top: 20px;
+  cursor: pointer;
+  font-size: 16px;
+  color: var(--text);
+  font-family: 'Chakra Petch', sans-serif;
+  font-weight: 600;
+  letter-spacing: 1px;
+  border-radius: 7px;
+  padding: 10px 45px;
+  background: var(--text2);
+  border: none;
+  transition: 0.3s ease;
+}
+
+.worm-btn:hover {
+  color: var(--text2);
+  background: var(--text);
+}
+
+@media screen and (max-width: 500px) {
+  .worm-scoreboard {
+    gap: 24px;
+    font-size: 15px;
+  }
+  .worm-panel {
+    width: 320px;
+  }
+  .worm-dpad {
+    grid-template-columns: repeat(3, 44px);
+    grid-template-rows: repeat(2, 44px);
+  }
+  .worm-btn {
+    padding: 8px 30px;
+    font-size: 14px;
+  }
+}

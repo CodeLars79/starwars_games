@@ -1,0 +1,50 @@
+header {
+  min-height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+  z-index: 1;
+}
+
+.header-container {
+  text-align: center;
+}
+
+.logo {
+  height: 35px;
+  cursor: pointer;
+  transition: 0.5s;
+}
+
+.logo:hover {
+  opacity: 0.5;
+}
+
+header ul {
+  list-style-type: none;
+  padding: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px 40px;
+}
+
+header li {
+  text-align: center;
+}
+
+@media screen and (max-width: 500px) {
+  header {
+    min-height: 90px;
+  }
+  .logo {
+    height: 25px;
+  }
+
+  header ul {
+    font-size: 14px;
+    padding: 10px 7px;
+    gap: 10px 20px;
+  }
+}

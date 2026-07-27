@@ -1,0 +1,47 @@
+.game-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  max-width: 560px;
+  margin: 40px auto 0;
+  padding-top: 22px;
+  border-top: 1px solid rgba(226, 226, 226, 0.18);
+}
+
+.game-info__label {
+  font-size: 11px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--text2);
+  opacity: 0.6;
+}
+
+.game-info__title {
+  margin-top: 8px;
+  font-size: 18px;
+  color: var(--text2);
+}
+
+.game-info__text {
+  margin-top: 10px;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.55;
+  letter-spacing: 0.5px;
+  color: var(--text2);
+  opacity: 0.85;
+}
+
+@media screen and (max-width: 500px) {
+  .game-info {
+    margin-top: 28px;
+    padding-top: 18px;
+  }
+  .game-info__title {
+    font-size: 16px;
+  }
+  .game-info__text {
+    font-size: 14px;
+  }
+}

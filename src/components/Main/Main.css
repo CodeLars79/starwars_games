@@ -1,0 +1,40 @@
+.welcome-message {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+}
+
+.welcome-message > img {
+  width: 500px;
+  max-width: 100%;
+  font-size: 30px;
+  margin-top: 0;
+  text-align: center;
+}
+
+.welcome-message > p {
+  width: 350px;
+  max-width: 100%;
+  font-size: 16px;
+  color: var(--text2);
+  text-align: center;
+}
+
+@media screen and (max-width: 500px) {
+  .welcome-message {
+    gap: 10px;
+  }
+
+  .welcome-message > p {
+    width: 300px;
+    max-width: 100%;
+    font-size: 14px;
+    color: var(--text2);
+  }
+
+  .welcome-message > img {
+    width: 300px;
+  }
+}

@@ -1,0 +1,127 @@
+.sequence-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.seq-scoreboard {
+  display: flex;
+  gap: 40px;
+  margin-bottom: 20px;
+  color: var(--text2);
+  font-size: 18px;
+  letter-spacing: 2px;
+}
+
+.pads {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  padding: 22px;
+  width: 360px;
+  max-width: 100%;
+  background: var(--text2);
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.pad {
+  aspect-ratio: 1 / 1;
+  border: none;
+  border-radius: 14px;
+  cursor: default;
+  opacity: 0.55;
+  transition: opacity 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
+  box-shadow: inset 0 3px 10px rgba(0, 0, 0, 0.25);
+}
+
+.pads--live .pad {
+  cursor: pointer;
+}
+
+.pad--0 {
+  background: #1e6fb0;
+}
+.pad--1 {
+  background: #248a4e;
+}
+.pad--2 {
+  background: #b53535;
+}
+.pad--3 {
+  background: #7a45b8;
+}
+
+.pad.active,
+.pads--live .pad:hover {
+  opacity: 1;
+}
+
+.pad.active {
+  transform: scale(1.04);
+}
+
+.pad--0.active {
+  background: #43b6ff;
+  box-shadow: 0 0 26px rgba(67, 182, 255, 0.9);
+}
+.pad--1.active {
+  background: #4fe58a;
+  box-shadow: 0 0 26px rgba(79, 229, 138, 0.9);
+}
+.pad--2.active {
+  background: #ff5b5b;
+  box-shadow: 0 0 26px rgba(255, 91, 91, 0.9);
+}
+.pad--3.active {
+  background: #c78bff;
+  box-shadow: 0 0 26px rgba(199, 139, 255, 0.9);
+}
+
+.seq-status {
+  margin-top: 22px;
+  min-height: 24px;
+  color: var(--text2);
+  font-size: 18px;
+  text-align: center;
+}
+
+.seq-btn {
+  margin-top: 16px;
+  cursor: pointer;
+  font-size: 16px;
+  color: var(--text);
+  font-family: 'Chakra Petch', sans-serif;
+  font-weight: 600;
+  letter-spacing: 1px;
+  border-radius: 7px;
+  padding: 10px 45px;
+  background: var(--text2);
+  border: none;
+  transition: 0.3s ease;
+}
+
+.seq-btn:hover {
+  color: var(--text2);
+  background: var(--text);
+}
+
+@media screen and (max-width: 500px) {
+  .seq-scoreboard {
+    gap: 24px;
+    font-size: 15px;
+  }
+  .pads {
+    width: 280px;
+    gap: 14px;
+    padding: 16px;
+  }
+  .seq-status {
+    font-size: 15px;
+  }
+  .seq-btn {
+    padding: 8px 30px;
+    font-size: 14px;
+  }
+}

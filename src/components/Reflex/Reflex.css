@@ -1,0 +1,89 @@
+.reflex-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.reflex-scoreboard {
+  margin-bottom: 20px;
+  color: var(--text2);
+  font-size: 18px;
+  letter-spacing: 2px;
+}
+
+.reflex-zone {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: 460px;
+  max-width: 100%;
+  height: 300px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-family: 'Chakra Petch', sans-serif;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  transition: background 0.15s ease, transform 0.1s ease;
+}
+
+.reflex-zone:active {
+  transform: scale(0.99);
+}
+
+.reflex-title {
+  font-size: 44px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.reflex-sub {
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  opacity: 0.9;
+}
+
+/* Idle / result: neutral light panel */
+.reflex-zone--idle,
+.reflex-zone--result {
+  background: var(--text2);
+  color: var(--text);
+}
+
+/* Waiting: hold steady (imperial red/amber) */
+.reflex-zone--waiting {
+  background: #b53535;
+  color: #ffe9e9;
+  cursor: progress;
+}
+
+/* Ready: jump now (lightspeed green) */
+.reflex-zone--ready {
+  background: #2fbf6a;
+  color: #06331b;
+  box-shadow: 0 0 40px rgba(47, 191, 106, 0.6);
+}
+
+/* Too early */
+.reflex-zone--early {
+  background: #7a45b8;
+  color: #f3e9ff;
+}
+
+@media screen and (max-width: 500px) {
+  .reflex-scoreboard {
+    font-size: 15px;
+  }
+  .reflex-zone {
+    width: 320px;
+    height: 240px;
+  }
+  .reflex-title {
+    font-size: 32px;
+  }
+  .reflex-sub {
+    font-size: 14px;
+  }
+}
